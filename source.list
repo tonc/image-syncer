@@ -31,3 +31,4 @@ debian:bookworm-slim
 python:3.12-slim
 python:3.13-slim
 wuenci514/ysp-live:latest
+xkand/iventoy:latest
