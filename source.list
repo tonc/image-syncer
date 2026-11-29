@@ -30,5 +30,7 @@ golang:1.25-bookworm
 debian:bookworm-slim
 python:3.12-slim
 python:3.13-slim
+python:3.12-alpine
+python:3.13-alpine
 wuenci514/ysp-live:latest
 xkand/iventoy:latest
