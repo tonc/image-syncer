@@ -34,3 +34,4 @@ python:3.12-alpine
 python:3.13-alpine
 wuenci514/ysp-live:latest
 xkand/iventoy:latest
+hslr/sun-panel:latest
