@@ -1,5 +1,6 @@
 #!/bin/bash
-PREFIX="docker.cnb.cool/tonc5/img/"
+# PREFIX="docker.cnb.cool/tonc5/img/"
+PREFIX="swr.cn-north-4.myhuaweicloud.com/tonc/"
 OUT="images.yaml"
 > "$OUT"
 
@@ -9,13 +10,15 @@ while IFS= read -r line || [[ -n "$line" ]]; do
   line="${line%"${line##*[![:space:]]}"}"
   [[ -z "$line" ]] && continue
 
-  # 目标镜像名若含多个 /，只保留最后一个（去掉 registry 等多余层级）
-  target="$line"
-  while [[ "$target" == */*/* ]]; do
-    target="${target#*/}"
-  done
+  echo "\"$line\": \"${PREFIX}${line}\"" >> "$OUT"
 
-  echo "\"$line\": \"${PREFIX}${target}\"" >> "$OUT"
+  # # 目标镜像名若含多个 /，只保留最后一个（去掉 registry 等多余层级）
+  # target="$line"
+  # while [[ "$target" == */*/* ]]; do
+  #   target="${target#*/}"
+  # done
+
+  # echo "\"$line\": \"${PREFIX}${target}\"" >> "$OUT"
 done < source.list
 
 cat "$OUT"

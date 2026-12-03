@@ -46,3 +46,6 @@ jobs:
           DOCKER_PASS: ${{ secrets.DOCKER_PASS }}
           CNB_USER: ${{ secrets.CNB_USER }}
           CNB_PASS: ${{ secrets.CNB_PASS }}
+          SWR_USER: ${{ secrets.SWR_USER }}
+          SWR_PASS: ${{ secrets.SWR_PASS }}
+          

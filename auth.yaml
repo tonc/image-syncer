@@ -1,10 +1,15 @@
 docker.io:
   username: ${DOCKER_USER}
   password: ${DOCKER_PASS}
+  
 ghcr.io:
   username: ${GHCR_USER}
   password: ${GHCR_PASS}
+
 docker.cnb.cool:
   username: ${CNB_USER}
   password: ${CNB_PASS}
-  insecure: true
+
+swr.cn-north-4.myhuaweicloud.com:
+  username: ${SWR_USER}
+  password: ${SWR_PASS}

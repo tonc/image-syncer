@@ -35,9 +35,8 @@ python:3.13-alpine
 wuenci514/ysp-live:latest
 xkand/iventoy:latest
 hslr/sun-panel:latest
-registry.cn-shanghai.aliyuncs.com/zhinian-software/xianyu-scheduler:latest
-registry.cn-shanghai.aliyuncs.com/zhinian-software/xianyu-redis:7-alpine
-registry.cn-shanghai.aliyuncs.com/zhinian-software/xianyu-backend-web:latest
-registry.cn-shanghai.aliyuncs.com/zhinian-software/xianyu-frontend:latest
-registry.cn-shanghai.aliyuncs.com/zhinian-software/xianyu-mysql:8.0
-registry.cn-shanghai.aliyuncs.com/zhinian-software/xianyu-websocket:latest
+guiji2025/duix.avatar-5090:latest
+guiji2025/fish-speech-5090:latest
+guiji2025/duix.avatar:latest
+guiji2025/fun-asr:latest
+guiji2025/fish-speech-ziming:latest
