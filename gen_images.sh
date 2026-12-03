@@ -8,7 +8,14 @@ while IFS= read -r line || [[ -n "$line" ]]; do
   line="${line#"${line%%[![:space:]]*}"}"
   line="${line%"${line##*[![:space:]]}"}"
   [[ -z "$line" ]] && continue
-  echo "\"$line\": \"${PREFIX}${line}\"" >> "$OUT"
+
+  # 目标镜像名若含多个 /，只保留最后一个（去掉 registry 等多余层级）
+  target="$line"
+  while [[ "$target" == */*/* ]]; do
+    target="${target#*/}"
+  done
+
+  echo "\"$line\": \"${PREFIX}${target}\"" >> "$OUT"
 done < source.list
 
 cat "$OUT"
